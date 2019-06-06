@@ -1,1 +1,1 @@
-- 安装IDE
+- [安装IDE](https://github.com/ptrtonull-workshop/Ti/wiki/%E5%AE%89%E8%A3%85IDE)
