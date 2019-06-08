@@ -1,1 +1,2 @@
 - [安装IDE](https://github.com/ptrtonull-workshop/Ti/wiki/%E5%AE%89%E8%A3%85IDE)
+- [准备计划](https://github.com/ptrtonull-workshop/Ti/wiki/%E5%87%86%E5%A4%87%E8%AE%A1%E5%88%92)
